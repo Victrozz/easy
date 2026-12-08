@@ -1,0 +1,14 @@
+{
+  "days": {
+    "2026-12-09": {
+      "slots": {
+        "breakfast": {
+          "meal": "pollo-arroz",
+          "name": null,
+          "mode": "cook",
+          "status": null
+        }
+      }
+    }
+  }
+}
